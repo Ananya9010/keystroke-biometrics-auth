@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Databases
+*.db
+
+# ML models (optional)
+*.pth
+
+# Python cache
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Build folders
+dist/
+build/
